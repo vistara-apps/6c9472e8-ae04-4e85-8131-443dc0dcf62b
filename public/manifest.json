@@ -1,0 +1,14 @@
+{
+  "name": "AgentBet",
+  "description": "AgentBet is a Base Mini App built with Zara.",
+  "image": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=OG",
+  "external_url": "https://6c9472e8-ae04-4e85-8131-443dc0dcf62b.vercel.app",
+  "properties": {
+    "app": {
+      "name": "AgentBet",
+      "description": "AgentBet is a Base Mini App built with Zara.",
+      "url": "https://6c9472e8-ae04-4e85-8131-443dc0dcf62b.vercel.app",
+      "icon": "https://0co.to/images/zara-2.png"
+    }
+  }
+}

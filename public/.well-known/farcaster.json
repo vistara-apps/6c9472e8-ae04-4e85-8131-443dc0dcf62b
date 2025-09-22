@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "AgentBet",
+    "subtitle": "Built with Zara",
+    "description": "AgentBet is a Base Mini App built with Zara.",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://6c9472e8ae044e858131443dc0dcf62b-yq3d.vercel.app",
+    "splashImageUrl": "https://6c9472e8ae044e858131443dc0dcf62b-yq3d.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://6c9472e8ae044e858131443dc0dcf62b-yq3d.vercel.app/image.png",
+    "tagline": "AgentBet",
+    "screenshotUrls": [
+      "https://6c9472e8ae044e858131443dc0dcf62b-yq3d.vercel.app/screenshot.png",
+      "https://6c9472e8ae044e858131443dc0dcf62b-yq3d.vercel.app/screenshot.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://6c9472e8ae044e858131443dc0dcf62b-yq3d.vercel.app/api/webhook"
+  }
+}
