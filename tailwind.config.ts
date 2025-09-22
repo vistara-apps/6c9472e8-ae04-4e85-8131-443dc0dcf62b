@@ -11,7 +11,7 @@ const config: Config = {
       colors: {
         background: "var(--background)",
         foreground: "var(--foreground)",
-        // Design system color tokens
+        surface: "var(--surface)",
         primary: {
           DEFAULT: "var(--primary)",
           50: "var(--primary-50)",
@@ -65,6 +65,8 @@ const config: Config = {
         border: "var(--border)",
         input: "var(--input)",
         ring: "var(--ring)",
+        "text-primary": "var(--foreground)",
+        "text-secondary": "var(--secondary)",
         chart: {
           1: "var(--chart-1)",
           2: "var(--chart-2)",
